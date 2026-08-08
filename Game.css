@@ -1,0 +1,32 @@
+.cell {
+    width : 65px;
+    height : 75px;
+    border : 2px solid;
+    box-shadow: 0 0 0 2px;
+    line-height : 80px;
+    font-size: 50px;
+    cursor :pointer;
+}
+#game-container{
+    font-family:sans-serif;
+    text-align: center;
+    background-color: #dcd7d7;
+}
+ #board{
+     display: grid;
+     grid-template-columns: repeat(3,auto);
+     grid-template-rows: repeat(3,auto);
+     width: 225px;
+     margin: auto;
+     background-color: #254c9998;
+ }
+ #restartBtn{
+     margin-top: 20px;
+     padding: 10px 20px;
+     font-size: 16px;
+     cursor: pointer;
+     background-color: #4CAF50;
+     color: white;
+     border: none;
+     border-radius: 5px;
+ }
